@@ -32,8 +32,8 @@ LEGAL_OWNER=nsfzgth LEGAL_REPO=whichcard-legal scripts/publish-legal.sh
    - Branch: **main**, folder: **/ (root)**
    - Save.
 4. Wait about a minute, then verify these URLs load:
-   - https://nsfzgth.github.io/whichcard-legal/privacy.html
-   - https://nsfzgth.github.io/whichcard-legal/terms.html
+   - https://mengshi.github.io/whichcard-legal/privacy.html
+   - https://mengshi.github.io/whichcard-legal/terms.html
 5. In App Store Connect → **App Information**, set **Privacy Policy URL** to the privacy URL.
 
 If the GitHub account or repository name is different, update the two URLs at the top of
