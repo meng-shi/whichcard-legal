@@ -20,7 +20,7 @@ copies the three pages to the root, pushes, enables GitHub Pages, and checks tha
 three URLs return 200. To host it under a specific account or use another repo name:
 
 ```bash
-LEGAL_OWNER=nsfzgth LEGAL_REPO=whichcard-legal scripts/publish-legal.sh
+LEGAL_OWNER=meng-shi LEGAL_REPO=whichcard-legal scripts/publish-legal.sh
 ```
 
 ## Manual publish
@@ -32,8 +32,8 @@ LEGAL_OWNER=nsfzgth LEGAL_REPO=whichcard-legal scripts/publish-legal.sh
    - Branch: **main**, folder: **/ (root)**
    - Save.
 4. Wait about a minute, then verify these URLs load:
-   - https://mengshi.github.io/whichcard-legal/privacy.html
-   - https://mengshi.github.io/whichcard-legal/terms.html
+   - https://meng-shi.github.io/whichcard-legal/privacy.html
+   - https://meng-shi.github.io/whichcard-legal/terms.html
 5. In App Store Connect → **App Information**, set **Privacy Policy URL** to the privacy URL.
 
 If the GitHub account or repository name is different, update the two URLs at the top of
